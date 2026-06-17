@@ -1,0 +1,9 @@
+if command -v vsim > /dev/null 2>&1; then
+    echo "Setmentor is set"
+else
+	source /eda/scripts/init_questa_core_prime
+fi
+#vsim -c -do run.do
+#../netlist/postsyn_Filter.v    ../src/Filter.vhd
+vsim -do syn.do
+#vsim -do sim.do

@@ -1,0 +1,12 @@
+#!/bin/sh
+mkdir work
+if command -v setsynopsys > /dev/null 2>&1; then
+    echo "Setmentor is set"
+else
+    source /eda/scripts/init_design_vision
+fi
+
+#set -x  # Enable debugging mode
+dc_shell -f synthesize.tcl
+#vcd2saif -input ../vcd/clock_gating/Filter.vcd -output ../saif/Filter.saif
+#dc_shell -f power_consumption.tcl

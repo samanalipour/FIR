@@ -1,0 +1,4 @@
+    Hinst Name          Module Name                          Inst Count           Total Area
+-----------------------------------------------------------------------------------------
+myfilter_NBIT10                                                   10000            17775.450
+ clk_gate_DIN_FF_reg_0_ SNPS_CLOCK_GATE_HIGH_myfilter_NBIT10          1                4.256

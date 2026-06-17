@@ -1,0 +1,1 @@
+/home/isa18_2024_2025/saman/netlist/syn/clock_gating_half_freq/myfilter_NBIT10.sdc

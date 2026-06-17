@@ -1,0 +1,1 @@
+/home/isa18_2024_2025/saman/netlist/clock_gating_half_freq/myfir_NBIT10.sdc

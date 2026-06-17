@@ -1,0 +1,62 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : myfilter_NBIT10
+Version: S-2021.06-SP4
+Date   : Mon Oct 14 23:13:12 2024
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: B2[0] (input port clocked by MY_CLOCK)
+  Endpoint: M_3K_1_reg[2][15]
+            (rising edge-triggered flip-flop clocked by MY_CLOCK)
+  Path Group: MY_CLOCK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  myfilter_NBIT10    5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLOCK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.50       0.50 r
+  B2[0] (in)                                              0.00       0.50 r
+  mult_98/a[0] (myfilter_NBIT10_DW_mult_tc_40)            0.00       0.50 r
+  mult_98/U359/Z (CLKBUF_X3)                              0.05       0.55 r
+  mult_98/U515/ZN (XNOR2_X1)                              0.07       0.62 r
+  mult_98/U552/ZN (OAI22_X1)                              0.04       0.66 f
+  mult_98/U160/CO (FA_X1)                                 0.09       0.75 f
+  mult_98/U154/CO (FA_X1)                                 0.09       0.84 f
+  mult_98/U149/S (FA_X1)                                  0.15       0.99 r
+  mult_98/U385/ZN (NOR2_X1)                               0.03       1.02 f
+  mult_98/U504/ZN (NOR2_X1)                               0.05       1.08 r
+  mult_98/U539/ZN (NAND2_X1)                              0.03       1.11 f
+  mult_98/U594/ZN (OAI21_X1)                              0.07       1.18 r
+  mult_98/U577/ZN (INV_X1)                                0.04       1.21 f
+  mult_98/U572/ZN (OAI21_X1)                              0.05       1.26 r
+  mult_98/U571/ZN (XNOR2_X1)                              0.06       1.32 r
+  mult_98/product[15] (myfilter_NBIT10_DW_mult_tc_40)     0.00       1.32 r
+  M_3K_1_reg[2][15]/D (DFF_X1)                            0.01       1.33 r
+  data arrival time                                                  1.33
+
+  clock MY_CLOCK (rise edge)                              1.43       1.43
+  clock network delay (ideal)                             0.00       1.43
+  clock uncertainty                                      -0.07       1.36
+  M_3K_1_reg[2][15]/CK (DFF_X1)                           0.00       1.36 r
+  library setup time                                     -0.03       1.33
+  data required time                                                 1.33
+  --------------------------------------------------------------------------
+  data required time                                                 1.33
+  data arrival time                                                 -1.33
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

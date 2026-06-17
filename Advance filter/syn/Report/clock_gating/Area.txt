@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : myfilter_NBIT10
+Version: S-2021.06-SP4
+Date   : Mon Oct 14 23:50:16 2024
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /eda/dk/nangate45/synopsys/NangateOpenCellLibrary_typical_ecsm.db)
+
+Number of ports:                         2458
+Number of nets:                         13534
+Number of cells:                        10507
+Number of combinational cells:           9652
+Number of sequential cells:               687
+Number of macros/black boxes:               0
+Number of buf/inv:                       1250
+Number of references:                      75
+
+Combinational area:              14806.890035
+Buf/Inv area:                      722.190003
+Noncombinational area:            3235.357941
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 18042.247976
+Total area:                 undefined
+1

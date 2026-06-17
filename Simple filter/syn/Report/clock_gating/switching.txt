@@ -1,0 +1,55 @@
+Information: Updating design information... (UID-85)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : myfir_NBIT10
+Version: S-2021.06-SP4
+Date   : Mon Oct 14 20:21:30 2024
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /eda/dk/nangate45/synopsys/NangateOpenCellLibrary_typical_ecsm.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+myfir_NBIT10           5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+  Cell Internal Power  = 955.7801 uW   (59%)
+  Net Switching Power  = 663.5608 uW   (41%)
+                         ---------
+Total Dynamic Power    =   1.6193 mW  (100%)
+
+Cell Leakage Power     = 106.2521 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      3.8582           39.8329           58.3948           43.7494  (   2.54%)
+register         213.1564           88.1389        1.0453e+04          311.7477  (  18.07%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational    738.7663          535.5875        9.5741e+04        1.3701e+03  (  79.40%)
+--------------------------------------------------------------------------------------------------
+Total            955.7808 uW       663.5593 uW     1.0625e+05 nW     1.7256e+03 uW
+1

@@ -1,0 +1,8 @@
+#!/bin/sh
+mkdir work
+if command -v innovus > /dev/null 2>&1; then
+    echo "innovus is set"
+else
+    source /eda/scripts/init_cadence_2020-21
+fi
+innovus -files p_r.tcl

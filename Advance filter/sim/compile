@@ -1,0 +1,11 @@
+if command -v vsim > /dev/null 2>&1; then
+    echo "Setmentor is set"
+else
+	source /eda/scripts/init_questa_core_prime
+fi
+vdel -all
+vlib work
+echo "#######################Compiling VHDL files###############################"  
+vsim -c -do "vcom -f VHDL_file_list.f;quit"
+echo "#######################Compiling Verilog files###############################"  
+vsim -c -do "vlog -f Verilog_file_list.f;quit"

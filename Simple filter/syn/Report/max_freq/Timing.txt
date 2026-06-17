@@ -1,0 +1,96 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : myfir_NBIT10
+Version: S-2021.06-SP4
+Date   : Mon Oct 14 19:16:22 2024
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: B1[1] (input port clocked by MY_CLOCK)
+  Endpoint: DOUT_reg[9]
+            (rising edge-triggered flip-flop clocked by MY_CLOCK)
+  Path Group: MY_CLOCK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  myfir_NBIT10       5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLOCK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.50       0.50 f
+  B1[1] (in)                                              0.00       0.50 f
+  mult_44/a[1] (myfir_NBIT10_DW_mult_tc_9)                0.00       0.50 f
+  mult_44/U265/ZN (INV_X1)                                0.03       0.53 r
+  mult_44/U240/Z (XOR2_X1)                                0.08       0.61 r
+  mult_44/U246/Z (BUF_X1)                                 0.08       0.69 r
+  mult_44/U319/ZN (OAI22_X1)                              0.05       0.74 f
+  mult_44/U56/S (HA_X1)                                   0.08       0.82 f
+  mult_44/U267/ZN (INV_X1)                                0.03       0.85 r
+  mult_44/U284/ZN (OAI222_X1)                             0.06       0.91 f
+  mult_44/U283/ZN (AOI222_X1)                             0.11       1.02 r
+  mult_44/U282/ZN (OAI222_X1)                             0.07       1.09 f
+  mult_44/U281/ZN (AOI222_X1)                             0.10       1.18 r
+  mult_44/U268/ZN (INV_X1)                                0.03       1.21 f
+  mult_44/U280/ZN (AOI222_X1)                             0.10       1.31 r
+  mult_44/U235/ZN (OR2_X1)                                0.04       1.35 r
+  mult_44/U237/ZN (NAND3_X1)                              0.04       1.39 f
+  mult_44/U279/ZN (AOI222_X1)                             0.09       1.48 r
+  mult_44/U266/ZN (INV_X1)                                0.03       1.51 f
+  mult_44/U278/ZN (AOI222_X1)                             0.09       1.60 r
+  mult_44/U269/ZN (INV_X1)                                0.03       1.63 f
+  mult_44/U9/CO (FA_X1)                                   0.09       1.72 f
+  mult_44/U8/CO (FA_X1)                                   0.09       1.81 f
+  mult_44/U7/CO (FA_X1)                                   0.09       1.90 f
+  mult_44/U6/CO (FA_X1)                                   0.09       1.99 f
+  mult_44/U5/CO (FA_X1)                                   0.09       2.08 f
+  mult_44/U4/CO (FA_X1)                                   0.09       2.17 f
+  mult_44/U3/CO (FA_X1)                                   0.09       2.26 f
+  mult_44/U276/Z (XOR2_X1)                                0.07       2.33 f
+  mult_44/U275/ZN (XNOR2_X1)                              0.06       2.39 f
+  mult_44/product[18] (myfir_NBIT10_DW_mult_tc_9)         0.00       2.39 f
+  add_7_root_add_0_root_add_76/A[9] (myfir_NBIT10_DW01_add_6)
+                                                          0.00       2.39 f
+  add_7_root_add_0_root_add_76/U1_9/S (FA_X1)             0.13       2.52 f
+  add_7_root_add_0_root_add_76/SUM[9] (myfir_NBIT10_DW01_add_6)
+                                                          0.00       2.52 f
+  add_2_root_add_0_root_add_76/B[9] (myfir_NBIT10_DW01_add_5)
+                                                          0.00       2.52 f
+  add_2_root_add_0_root_add_76/U1_9/S (FA_X1)             0.15       2.67 r
+  add_2_root_add_0_root_add_76/SUM[9] (myfir_NBIT10_DW01_add_5)
+                                                          0.00       2.67 r
+  add_1_root_add_0_root_add_76/B[9] (myfir_NBIT10_DW01_add_1)
+                                                          0.00       2.67 r
+  add_1_root_add_0_root_add_76/U1_9/S (FA_X1)             0.12       2.79 f
+  add_1_root_add_0_root_add_76/SUM[9] (myfir_NBIT10_DW01_add_1)
+                                                          0.00       2.79 f
+  add_0_root_add_0_root_add_76/B[9] (myfir_NBIT10_DW01_add_0)
+                                                          0.00       2.79 f
+  add_0_root_add_0_root_add_76/U1_9/S (FA_X1)             0.14       2.94 r
+  add_0_root_add_0_root_add_76/SUM[9] (myfir_NBIT10_DW01_add_0)
+                                                          0.00       2.94 r
+  DOUT_reg[9]/D (DFFR_X1)                                 0.01       2.95 r
+  data arrival time                                                  2.95
+
+  clock MY_CLOCK (rise edge)                              3.05       3.05
+  clock network delay (ideal)                             0.00       3.05
+  clock uncertainty                                      -0.07       2.98
+  DOUT_reg[9]/CK (DFFR_X1)                                0.00       2.98 r
+  library setup time                                     -0.03       2.95
+  data required time                                                 2.95
+  --------------------------------------------------------------------------
+  data required time                                                 2.95
+  data arrival time                                                 -2.95
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

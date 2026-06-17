@@ -1,0 +1,56 @@
+Information: Updating design information... (UID-85)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: The derived toggle rate value (0.655738) for the clock net 'CLK' conflicts with the annotated value (65.750000). Using the annotated value. (PWR-12)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : myfir_NBIT10
+Version: S-2021.06-SP4
+Date   : Mon Oct 14 19:39:16 2024
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /eda/dk/nangate45/synopsys/NangateOpenCellLibrary_typical_ecsm.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+myfir_NBIT10           5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+  Cell Internal Power  = 104.7589 mW   (60%)
+  Net Switching Power  =  69.3052 mW   (40%)
+                         ---------
+Total Dynamic Power    = 174.0641 mW  (100%)
+
+Cell Leakage Power     = 107.6166 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
+register       2.8485e+04        1.0559e+04        1.0287e+04        3.9054e+04  (  22.42%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  7.6275e+04        5.8746e+04        9.7330e+04        1.3512e+05  (  77.58%)
+--------------------------------------------------------------------------------------------------
+Total          1.0476e+05 uW     6.9305e+04 uW     1.0762e+05 nW     1.7417e+05 uW
+1
